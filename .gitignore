@@ -1,0 +1,78 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+# pipenv
+Pipfile.lock
+
+# Poetry
+poetry.lock
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Pyright type check reports
+pyright-report/
+
+# VS Code settings
+.vscode/
+
+# local python env
+python_env/
+env.bak/
+
+# macOS
+.DS_Store
+
+# Uvicorn log files
+uvicorn.log
+
+# uv: in case user uses 'uv' (universal venv) folder
+.uv/
+uv-env/
+uv/
+
+# Editor configs
+*.swp
+*.swo
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# mypy
+.mypy_cache/
+.dmypy.json
+.pyre/
+
+# Cython debug symbols
+cython_debug/
+
+# Systemd
+*.service
+
+# Logs
+*.log
+
+# PyCharm
+.idea/
